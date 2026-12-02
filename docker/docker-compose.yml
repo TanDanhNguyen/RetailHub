@@ -1,0 +1,19 @@
+
+services:
+  retailhub-api:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    container_name: retailhub-api
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  retailhub-web:
+    build:
+      context: ../frontend/retailhub-web
+      dockerfile: Dockerfile
+    container_name: retailhub-web
+    ports:
+      - "3000:80"
+    restart: unless-stopped
