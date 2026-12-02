@@ -10,4 +10,9 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\RetailHub.Application\RetailHub.Application.csproj" />
+    <ProjectReference Include="..\RetailHub.Infrastructure\RetailHub.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -20,4 +20,9 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\RetailHub.Domain\RetailHub.Domain.csproj" />
+    <ProjectReference Include="..\..\src\RetailHub.Application\RetailHub.Application.csproj" />
+  </ItemGroup>
+
 </Project>

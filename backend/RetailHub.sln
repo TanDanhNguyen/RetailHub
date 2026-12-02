@@ -15,9 +15,9 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetailHub.Notification.Work
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetailHub.Application", "src\RetailHub.Application\RetailHub.Application.csproj", "{50597B95-80D6-495D-871B-D60D0FE43B38}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetailHub.IntegrationTests", "test\RetailHub.IntegrationTests\RetailHub.IntegrationTests.csproj", "{8C7037B2-149F-B65C-CBAF-A0BC302153BD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetailHub.IntegrationTests", "tests\RetailHub.IntegrationTests\RetailHub.IntegrationTests.csproj", "{8C7037B2-149F-B65C-CBAF-A0BC302153BD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetailHub.UnitTests", "test\RetailHub.UnitTests\RetailHub.UnitTests.csproj", "{F43F03CA-5C83-1CF6-244C-19DB9167BDF6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetailHub.UnitTests", "tests\RetailHub.UnitTests\RetailHub.UnitTests.csproj", "{F43F03CA-5C83-1CF6-244C-19DB9167BDF6}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RetailHub.API", "src\RetailHub.API\RetailHub.API.csproj", "{A70709A6-685F-421E-9745-7896BA152AE6}"
 EndProject
