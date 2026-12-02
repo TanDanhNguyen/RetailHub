@@ -1,3 +1,7 @@
+using RetailHub.Infrastructure;
+using RetailHub.Infrastructure.Persistence;
+using RetailHub.API.Middleware;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -6,6 +10,11 @@ builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+builder.Services.AddInfrastructure(builder.Configuration);
+
+builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+builder.Services.AddProblemDetails();
 
 var app = builder.Build();
 
@@ -22,4 +31,20 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+app.UseExceptionHandler();
+
+app.MapGet("/api/health/database",
+    async (ApplicationDbContext dbContext) =>
+    {
+        var canConnect = await dbContext.Database.CanConnectAsync();
+
+        return Results.Ok(new
+        {
+            Database = "RetailHubDb",
+            Connected = canConnect
+        });
+    });
+
 app.Run();
+
+public partial class Program { }

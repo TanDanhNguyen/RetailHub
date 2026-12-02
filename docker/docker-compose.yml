@@ -17,3 +17,19 @@ services:
     ports:
       - "3000:80"
     restart: unless-stopped
+    
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: retailhub-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD}
+    ports:
+      - "14330:1433"
+    volumes:
+      - retailhub_sql_data:/var/opt/mssql
+    restart: unless-stopped
+
+volumes:
+  retailhub_sql_data:
