@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
@@ -23,6 +23,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\RetailHub.Domain\RetailHub.Domain.csproj" />
     <ProjectReference Include="..\..\src\RetailHub.Application\RetailHub.Application.csproj" />
+    <ProjectReference Include="..\..\src\RetailHub.Infrastructure\RetailHub.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

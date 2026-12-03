@@ -26,6 +26,8 @@ public class ApplicationDbContext : DbContext
     public DbSet<OutboxMessage> OutboxMessages
         => Set<OutboxMessage>();
 
+    public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
